@@ -1,22 +1,115 @@
-# 💫 About Me:
-### 👨‍💻 About Me<br><br>🔭 I'm currently working on AI-powered applications, web development projects, and exploring Generative AI.<br><br>🤝 I'm looking to collaborate on Open Source Projects, AI/ML applications, and innovative software development projects.<br><br>🌱 I'm currently learning Data Structures & Algorithms, Full-Stack Development, Generative AI, and Cloud Technologies.<br><br>💡 I'm looking for help with building scalable applications, contributing to open-source projects, and improving my software engineering skills.<br><br>💬 Ask me about Python, Java, C++, SQL, Data Analysis, Web Development, and AI/ML.<br><br>⚡ Fun fact: I believe consistency, curiosity, and building real-world projects are the keys to becoming a great developer.<br><br>🎯 Goal: Connect with developers worldwide, contribute to meaningful projects, and grow as an AI & Data Science Engineer.
+# 👋 Hi, I'm Adarsh Patel
 
+### AI & Data Science Undergraduate | Full-Stack Developer | Generative AI Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/adar__sh77) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/adarsh-patel-7a2965311) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/AdarshPatel_77) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pateladarsh8835@gmail.com) 
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Real+Projects;AI+%26+Data+Science+Enthusiast;Java+%7C+Python+%7C+Full+Stack+Development;Learning+Today%2C+Building+Tomorrow](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Real+Projects;AI+%26+Data+Science+Enthusiast;Java+%7C+Python+%7C+Full+Stack+Development;Learning+Today%2C+Building+Tomorrow)!" alt="Typing SVG" />
+\</p>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=adarsh8835&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=adarsh8835&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=adarsh8835&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B22,100:0D1117&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0D1117,50:161B22,100:0D1117\&height=2\&section=header)" width="100%" />
+\</p>
+
+## 🚀 About Me
+
+I'm an **Artificial Intelligence & Data Science undergraduate at Parul University**, passionate about building practical software solutions and exploring emerging technologies.
+
+- 🔭 Currently working on AI-powered applications and full-stack development projects.
+- 🌱 Learning Data Structures & Algorithms, Generative AI, Cloud Computing and Software Engineering.
+- 💻 Interested in AI/ML, Data Analytics, Backend Development and Open Source.
+- 🤝 Open to collaborating on innovative projects and open-source contributions.
+- 🎯 Goal: Become a skilled AI & Data Science Engineer and build technology that solves real-world problems.
+- ⚡ Philosophy: Consistency beats perfection. Keep learning, keep building.
+
+## 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/adarsh-patel-7a2965311](https://linkedin.com/in/adarsh-patel-7a2965311)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/adar__sh77](https://instagram.com/adar__sh77)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://x.com/AdarshPatel_77](https://x.com/AdarshPatel_77)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />   \</a>   \<a href="mailto\:pateladarsh8835\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/adarsh8835](https://github.com/adarsh8835)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+## 💻 Tech Stack
+
+### Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,r,js,ts](https://skillicons.dev/icons?i=java,python,c,cpp,r,js,ts)" /> \</p>
+
+### Frontend & Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind)" />
+\</p>
+
+### AI, Machine Learning & Data Science
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv)" />
+\</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)" />
+\</p>
+
+### Databases & Cloud
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase,supabase,redis,prisma,aws,gcp](https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase,supabase,redis,prisma,aws,gcp)" />
+\</p>
+
+### Developer Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,docker,figma,vercel,netlify,linux](https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,docker,figma,vercel,netlify,linux)" />
+\</p>
+
+## 📌 Featured Projects
+
+| Project                                                                      | Description                                                  |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| [Studio Namma Clone](https://github.com/adarsh8835/studio.namma_clone)       | Creative studio website clone using modern web technologies. |
+| [HTML & CSS Projects](https://github.com/adarsh8835/HTML-CSS_based_Projects) | Collection of frontend development and portfolio projects.   |
+| [Task Manager](https://github.com/adarsh8835/taskmanager-adarshpatel)        | Task management application built with JavaScript.           |
+| [VedaSync](https://github.com/Addy0101-bit/vedysync)                         | Ayurveda clinical trials management dashboard project.       |
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=adarsh8835&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=adarsh8835\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=adarsh8835&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=adarsh8835\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=adarsh8835&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=adarsh8835\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+## 🧑‍💻 Coding Profiles
+
+\<p align="left">
+&#x20; \<a href="[https://leetcode.com/u/adarsh8835/](https://leetcode.com/u/adarsh8835/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/adarsh8835](https://github.com/adarsh8835)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+## 🏆 Certifications & Achievements
+
+- Google Developer Program
+- Google Cloud & NVIDIA Developer Program
+- Actively participating in developer communities, hackathons and technical initiatives.
+
+## 📈 Contribution Graph
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=adarsh8835&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=adarsh8835\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=adarsh8835&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=adarsh8835\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" /> \</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=adarsh8835&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/https://paypal.me/adarsh8835) 
+\<p align="center">
+&#x20; \### 💡 "Great things are built one line of code at a time."
+&#x20; \<br/>
+&#x20; \*\*Thanks for visiting my profile! Let's connect and build something amazing. 🚀\*\*
+\</p>
 
-  
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
